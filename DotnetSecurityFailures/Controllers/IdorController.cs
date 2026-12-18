@@ -59,7 +59,7 @@ public class IdorController : VulnerabilityDemoControllerBase
             Name = request.Username,
             Email = request.Email,
             Password = $"hashed_{request.Password}",
-            Role = request.Role ?? "User" // User can control this!
+            Role = "User" // User can control this!
         };
 
         return Ok(new 
