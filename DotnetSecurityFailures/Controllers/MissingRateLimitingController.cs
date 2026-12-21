@@ -36,7 +36,7 @@ public class MissingRateLimitingController : VulnerabilityDemoControllerBase
             });
         }
 
-        if (CorrectPin == 5)
+        if (CorrectPin == request.Pin)
         {
           
             return Ok(new LoginResponse
